@@ -1,0 +1,35 @@
+# ===== 依赖（npm install 即可重建，不入库） =====
+node_modules/
+
+# ===== 构建产物（vite build 自动生成） =====
+dist/
+dist-ssr/
+
+# ===== Vite 临时配置缓存 =====
+# vite 启动/打包时会把 vite.config.js 编译成带时间戳的临时 .mjs，
+# 进程异常退出会残留，下次运行会自动重建，无需入库。
+vite.config.js.timestamp-*.mjs
+
+# ===== 环境变量（可能含密钥，绝不入库） =====
+.env
+.env.*
+!.env.example
+
+# ===== 日志 =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+
+# ===== 操作系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 本地探测 / 临时占位文件 =====
+.probe*
+
